@@ -1,0 +1,27 @@
+﻿# Large training/model artifacts
+LLaMA-Factory-main/
+RAG-Retrieval/
+models/
+mongodb-7.0.20/
+log/
+runtime/
+
+# Generated data and local db
+/data/mongodb/
+/data/saved_index/
+/data/processed_docs/
+/data/qa_pairs/
+/data/rerank_data/
+/data/summary_data/
+/data/saved_images/
+
+# Binary artifacts
+*.pkl
+*.db
+*.log
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.tar.gz
+.DS_Store
